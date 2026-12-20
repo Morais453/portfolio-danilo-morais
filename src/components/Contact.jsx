@@ -173,7 +173,7 @@ export default function Contact() {
               </div>
             </div>
 
-            <QRCodeCard />
+            {import.meta.env.DEV && <QRCodeCard />}
           </div>
 
           {/* Coluna Direita: Formulário Seguro (sem armazenamento) */}
