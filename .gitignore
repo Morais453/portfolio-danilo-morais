@@ -1,0 +1,17 @@
+# Dependências
+node_modules/
+
+# Build de produção
+dist/
+dist-ssr/
+
+# Variáveis de ambiente (NUNCA subir dados privados)
+.env
+.env.local
+.env.*.local
+
+# Logs e editor
+*.log
+.DS_Store
+.vscode/
+.idea/
