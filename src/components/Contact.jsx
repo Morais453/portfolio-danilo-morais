@@ -187,7 +187,7 @@ export default function Contact() {
                 <h3 className="text-lg font-bold text-zinc-100">Enviar Solicitação Rápida</h3>
                 <span className="inline-flex items-center gap-1 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-1 text-[11px] font-medium text-emerald-300">
                   <Lock className="h-3 w-3" />
-                  LGPD / Zero Banco
+                  
                 </span>
               </div>
 
@@ -219,7 +219,7 @@ export default function Contact() {
                     type="text"
                     required
                     maxLength={80}
-                    placeholder="Ex.: Maria Silva"
+                    placeholder="Ex.: Lili Ribeiro"
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     className="mt-1.5 w-full rounded-xl border border-zinc-800 bg-zinc-950 px-3.5 py-2.5 text-sm text-zinc-100 placeholder-zinc-600 focus:border-cyan-500 focus:outline-none"
