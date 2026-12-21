@@ -224,6 +224,13 @@ export const PORTFOLIO_CONFIG = {
       description:
         'Vivência em rotinas de Recursos Humanos, controle documental, atendimento ao público, elaboração de materiais de apoio e orientação técnica em monitoria universitária.',
     },
+    {
+      role: 'Sistema de Controle de Empréstimos — CAMVET (Projeto Voluntário)',
+      context: 'Centro Acadêmico de Medicina Veterinária (UFRA)',
+      period: 'Voluntário',
+      description:
+        'Desenvolvimento de aplicação local completa (Python, FastAPI, SQLAlchemy e SQLite) para digitalizar o controle de empréstimos de materiais do centro acadêmico, com prazo automático de 24h, auditoria de histórico, backup diário automático, documentação de engenharia e empacotamento em executável portátil para Windows.',
+    },
     /* {
       role: 'Transporte Particular sob Agendamento',
       context: 'Serviço Autônomo',
