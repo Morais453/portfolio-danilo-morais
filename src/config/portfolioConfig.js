@@ -21,10 +21,11 @@ export const PORTFOLIO_CONFIG = {
     // headline: 'Soluções em TI, Organização Administrativa e Transporte Particular',
     headline: 'Soluções em TI e Administração',
     shortBio:
-      'Atendimento ágil, organizado e confiável para pessoas físicas e empresas. Combino experiência prática em sustentação de sistemas, análise de dados, rotinas administrativas e condução segura sob agendamento.',
+      'Atendimento ágil, organizado e confiável para pessoas físicas e empresas. Combino experiência prática em sustentação de sistemas, análise de dados e rotinas administrativas.',
+      /* 'Atendimento ágil, organizado e confiável para pessoas físicas e empresas. Combino experiência prática em sustentação de sistemas, análise de dados, rotinas administrativas e condução segura sob agendamento.', */
     aboutParagraphs: [
       'Sou graduando em Licenciatura em Computação (UFRA) com vivência prática em sustentação de sistemas administrativos, banco de dados, automação e apoio a rotinas operacionais.',
-      'Meu foco é resolver problemas de forma objetiva — seja estruturando uma planilha, analisando dados em SQL/Python, prestando suporte técnico ou realizando deslocamentos pontuais com discrição e responsabilidade.',
+      'Meu foco é resolver problemas de forma objetiva — seja estruturando uma planilha, analisando dados em SQL/Python, prestando suporte técnico ou realizando serviços pontuais com discrição e responsabilidade.',
       'Trabalho com comunicação transparente, prazos combinados e respeito rigoroso à privacidade e segurança das informações de cada cliente.',
     ],
     // Opcional: coloque o caminho de uma foto em /public (ex.: '/foto-perfil.jpg') ou deixe vazio '' para usar o avatar estilizado com iniciais
@@ -66,7 +67,7 @@ export const PORTFOLIO_CONFIG = {
         {
           name: 'Desenvolvimento de Sistemas, APIs & Web',
           detail:
-            'Criação de sites institucionais, portfólios, aplicações sob medida e integração de APIs utilizando Python (FastAPI), Java e React.',
+            'Criação de sites institucionais, portfólios, aplicações sob medida e integração de APIs utilizando Python (FastAPI).',
         },
         {
           name: 'IA Generativa & Bases de Conhecimento',
@@ -181,7 +182,7 @@ export const PORTFOLIO_CONFIG = {
   skills: [
     {
       group: 'TI & Dados',
-      items: ['SQL & PostgreSQL', 'Python (Pandas / FastAPI)', 'Java', 'Git & GitHub', 'Desenvolvimento Web'],
+      items: ['SQL & PostgreSQL', 'Python (Pandas / FastAPI)', 'Git & GitHub', 'Desenvolvimento Web'],
     },
     {
       group: 'IA & Nuvem',
@@ -214,7 +215,7 @@ export const PORTFOLIO_CONFIG = {
       context: 'Projetos Acadêmicos e Autônomos',
       period: 'Contínuo',
       description:
-        'Desenvolvimento de sistemas cliente-servidor em Java, automação de controle financeiro via leitura de CSV e Google Sheets, análise de dados com SQL/Python e aplicação de aprendizado de máquina.',
+        'Desenvolvimento de sistemas de controle administrativo em python, análise de dados com SQL/Python e aplicação de aprendizado de máquina.',
     },
     {
       role: 'Apoio Administrativo, RH e Monitoria Acadêmica',

@@ -243,7 +243,7 @@ export default function Contact() {
                       Tecnologia da Informação (TI)
                     </option>
                     <option value="Auxiliar Administrativo">Auxiliar Administrativo</option>
-                    <option value="Motorista Particular">Motorista Particular</option>
+                    {/* <option value="Motorista Particular">Motorista Particular</option> */}
                     <option value="Outro / Dúvida Geral">Outro / Dúvida Geral</option>
                   </select>
                 </div>

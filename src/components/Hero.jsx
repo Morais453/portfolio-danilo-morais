@@ -101,7 +101,7 @@ export default function Hero() {
                 <h2 className="mt-4 text-lg font-bold text-zinc-100">{profile.name}</h2>
                 <p className="mt-1 text-xs text-zinc-400">2 Áreas de Atuação</p>
 
-                <div className="mt-5 grid w-full grid-cols-3 gap-2 text-center">
+                <div className="mt-5 grid w-full grid-cols-2 gap-2 text-center">
                   <a
                     href="#servico-ti"
                     className="rounded-xl border border-cyan-500/25 bg-cyan-500/10 px-2 py-2.5 text-xs font-semibold text-cyan-300 transition hover:bg-cyan-500/20"
