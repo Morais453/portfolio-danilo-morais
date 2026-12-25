@@ -17,6 +17,7 @@ export const PORTFOLIO_CONFIG = {
   profile: {
     name: 'Danilo Morais',
     initials: 'DM',
+    logoUrl: '/monogramDMfavicon.png',
     roleBadge: 'Prestação de Serviços Profissionais',
     // headline: 'Soluções em TI, Organização Administrativa e Transporte Particular',
     headline: 'Soluções em TI e Administração',
@@ -29,7 +30,7 @@ export const PORTFOLIO_CONFIG = {
       'Trabalho com comunicação transparente, prazos combinados e respeito rigoroso à privacidade e segurança das informações de cada cliente.',
     ],
     // Opcional: coloque o caminho de uma foto em /public (ex.: '/foto-perfil.jpg') ou deixe vazio '' para usar o avatar estilizado com iniciais
-    avatarUrl: '',
+    avatarUrl: '/favicon.jpg',
     region: 'Belém e Região Metropolitana — PA',
     availability: 'Atendimento sob agendamento (presencial e remoto)',
   },

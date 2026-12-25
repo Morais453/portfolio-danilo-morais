@@ -21,8 +21,19 @@ export default function Navbar() {
           href="#inicio"
           className="flex items-center gap-2.5 text-zinc-100 transition hover:opacity-90"
         >
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-cyan-500/30 bg-cyan-500/10 text-sm font-extrabold tracking-tight text-cyan-400">
-            {PORTFOLIO_CONFIG.profile.initials}
+          <span className="flex h-11 w-11 items-center justify-center rounded-xl border border-cyan-500/30 bg-cyan-500/10 text-sm font-extrabold tracking-tight text-cyan-400">
+            {/* {PORTFOLIO_CONFIG.profile.initials} */}
+            {PORTFOLIO_CONFIG.profile.logoUrl ? (
+            <img
+              src={PORTFOLIO_CONFIG.profile.logoUrl}
+              alt={`Logo ${PORTFOLIO_CONFIG.profile.name}`}
+              className="h-9 w-9 rounded-xl border border-zinc-800 object-cover"
+            />
+          ) : (
+            <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-cyan-500/30 bg-cyan-500/10 text-sm font-extrabold tracking-tight text-cyan-400">
+              {PORTFOLIO_CONFIG.profile.initials}
+            </span>
+          )}
           </span>
           <div className="leading-tight">
             <span className="block text-sm font-bold text-zinc-100">
