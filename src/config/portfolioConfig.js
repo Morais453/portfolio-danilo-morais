@@ -213,41 +213,193 @@ export const PORTFOLIO_CONFIG = {
     },
   ],
 
-  experiences: [
+experiences: [
     {
-      role: 'Sustentação de Sistemas Administrativos (TI — N2 & QA)',
-      context: 'Atuação em Ambiente Institucional Público',
-      period: 'Atual',
-      description:
-        'Apoio técnico em sustentação de sistemas administrativos, validação de regras de negócio em homologação, testes funcionais, padronização de catálogos de incidentes e estruturação de bases de conhecimento com IA.',
+      id: 'trt8',
+      organization: 'Tribunal Regional do Trabalho da 8ª Região (TRT-8)',
+      role: 'Estagiário de Apoio Técnico e Administrativo – TI e Sistemas (DISAD/SETIN)',
+      period: 'Mar/2025 – Atual',
+      categories: ['TI & Sistemas', 'Dados & IA'],
+      accent: 'cyan',
+      summary:
+        'Atuação na sustentação de sistemas institucionais críticos (N2), levantamento de requisitos, testes funcionais, auditoria de dados em SQL e implementação de IA Generativa aplicada ao suporte.',
+      deliverables: [
+        {
+          title: 'Projeto Assistente de Suporte N2 – DISAD (IA Generativa)',
+          description:
+            'Desenvolvimento e treinamento de assistente de IA via Engenharia de Prompts para acelerar a triagem de chamados no Assyst, apoiar o diagnóstico de causas raiz e estruturar o Catálogo de Incidentes da divisão.',
+          caseStudy: {
+            subtitle: 'TRT-8 • DISAD/SETIN • IA Generativa aplicada ao Suporte N2',
+            problem:
+              'Alto volume de chamados técnicos recorrentes no Assyst com triagem manual lenta e conhecimento operacional disperso entre atendimentos.',
+            solution:
+              'Estruturação do Catálogo de Incidentes da divisão e criação de um assistente baseado em Engenharia de Prompts treinado nas regras e fluxos internos para apoiar a análise de causa raiz.',
+            impact:
+              'Aceleração na triagem e classificação de incidentes, padronização das respostas técnicas e redução do tempo de diagnóstico em nível 2.',
+          },
+        },
+        {
+          title: 'Projeto SAF Importador (Integração com PROAD)',
+          description:
+            'Análise de banco de dados e execução de testes manuais na fase de pré-produção, assumindo em produção a capacitação técnica aos usuários nas unidades do tribunal.',
+          caseStudy: {
+            subtitle: 'TRT-8 • Integração de Sistemas & Implantação',
+            problem:
+              'Necessidade de garantir a integridade dos dados importados para o PROAD antes da virada em produção e preparar servidores para o novo fluxo.',
+            solution:
+              'Validação de tabelas e regras no banco de dados com execução de baterias de testes manuais em pré-produção, seguida de treinamentos práticos nas unidades.',
+            impact:
+              'Implantação mais segura com mitigação de falhas em produção e adoção rápida da ferramenta pelas equipes usuárias.',
+          },
+        },
+        {
+          title: 'Projeto APP-SCMP (Gestão de Patrimônio)',
+          description:
+            'Análise técnica de arquivos recebidos, mapeamento de configurações e fluxo de autenticação em parceria com servidor da área, reuniões de alinhamento com o setor demandante, instalação do aplicativo e apresentação inicial de uso.',
+          caseStudy: {
+            subtitle: 'TRT-8 • Implantação, Alinhamento & Onboarding',
+            problem:
+              'Os arquivos do aplicativo foram recebidos com informações insuficientes ou sem instruções detalhadas sobre configurações, funcionamento e etapas de autenticação.',
+            solution:
+              'Em conjunto com outro servidor, foi realizada a análise das configurações e do fluxo de autenticação do app, aliada a reuniões com o setor demandante para alinhar expectativas e viabilidade técnica. Após a publicação em produção, conduzi a instalação e a apresentação inicial do funcionamento aos usuários.',
+            impact:
+              'Implantação bem-sucedida de uma solução reaproveitada entre tribunais, alinhada às necessidades do setor e entregue com capacitação inicial para uso imediato.',
+          },
+        },
+        {
+          title: 'Sustentação N2 & Governança de Dados',
+          description:
+            'Atendimento técnico a servidores nos sistemas, padronização da hierarquia documental e consultas SQL para auditoria e integridade de registros.',
+        },
+      ],
+      tags: [
+        'Suporte N2',
+        'SQL',
+        'Engenharia de Prompts',
+        'Java (Backend)',
+        'QA / Homologação',
+        'Assyst',
+        'Requisitos',
+      ],
     },
     {
-      role: 'Projetos de Desenvolvimento, Dados e Automação',
-      context: 'Projetos Acadêmicos e Autônomos',
-      period: 'Contínuo',
-      description:
-        'Desenvolvimento de sistemas de controle administrativo em python, análise de dados com SQL/Python e aplicação de aprendizado de máquina.',
+      id: 'ufra-eng-dados',
+      organization: 'Projetos de Engenharia de Software, Dados e IA (UFRA)',
+      role: 'Desenvolvedor Full-Stack, Analista de Requisitos & Pesquisador',
+      period: '2026 – 2027',
+      categories: ['TI & Sistemas', 'Dados & IA'],
+      accent: 'cyan',
+      summary:
+        'Construção de sistemas completos, pipelines de dados e modelos de Machine Learning aplicados a problemas reais no ambiente acadêmico e ambiental.',
+      deliverables: [
+        {
+          title: 'Sistema de Controle de Empréstimos (CAMVET / UFRA)',
+          description:
+            'Substituição de controles manuais do Centro Acadêmico de Medicina Veterinária por uma API RESTful em Python (FastAPI) com SQLite/SQLAlchemy, regras de negócio (RN01 a RN10), DER, prazo automático de 24h, backup diário e testes com pytest.',
+          caseStudy: {
+            subtitle: 'Projeto Voluntário • Python, FastAPI, SQLAlchemy & SQLite',
+            problem:
+              'Controle manual de empréstimos de materiais do centro acadêmico sujeito a perda de histórico, falta de rastreabilidade e atrasos sem alerta.',
+            solution:
+              'Modelagem relacional (DER), levantamento formal de regras de negócio (RN01 a RN10) e construção de sistema local com FastAPI, SQLite, prazo automático de 24h, backup diário e suíte de testes em pytest.',
+            impact:
+              'Digitalização completa do acervo com auditoria de histórico, operação offline confiável e redução drástica de erros operacionais.',
+          },
+        },
+        {
+          title: 'TCC – Árvores que a Máquina Reconhece',
+          description:
+            'Pesquisa aplicada em Inteligência Artificial e visão computacional utilizando Python e Google Teachable Machine.',
+        },
+        {
+          title: 'Vida+ Acessível (Projeto de Acessibilidade Digital)',
+          description:
+            'Proposta e prototipagem em Flutter de uma aplicação multiplataforma (mobile e web) para inclusão e autonomia de pessoas com deficiência, integrando interface acessível (WCAG), assistente virtual com IA, módulo de empregabilidade e botão SOS com geolocalização.',
+          caseStudy: {
+            subtitle: 'UFRA • Acessibilidade Digital • Flutter, Design Inclusivo & IA',
+            problem:
+              'Barreiras físicas, comunicacionais e digitais que restringem a autonomia, a mobilidade urbana e o acesso de pessoas com deficiência a serviços públicos e ao mercado de trabalho.',
+            solution:
+              'Conceção e prototipagem digital em Flutter orientada pelo Design Universal, WCAG e Lei Brasileira de Inclusão (LBI), reunindo suporte a leitores de tela, alto contraste, comandos de voz, assistente com IA, vagas inclusivas e rede de apoio com botão SOS e mapa de locais acessíveis.',
+            impact:
+              'Solução conceitual e protótipo voltados para ampliar a independência cotidiana, a segurança em emergências e a conexão com oportunidades de capacitação e empregabilidade.',
+          },
+          link: {
+            label: 'Ver no GitHub',
+            url: 'https://github.com/Morais453/vida_mais_acessivel',
+          },
+        },
+      ],
+      tags: [
+        'Python',
+        'FastAPI',
+        'PostgreSQL',
+        'SQLite',
+        'pytest',
+        'Scikit-Learn',
+        'Git/GitHub',
+      ],
     },
     {
-      role: 'Apoio Administrativo, RH e Monitoria Acadêmica',
-      context: 'Experiência Corporativa e Universitária',
-      period: 'Experiência Prévia',
-      description:
-        'Vivência em rotinas de Recursos Humanos, controle documental, atendimento ao público, elaboração de materiais de apoio e orientação técnica em monitoria universitária.',
+      id: 'executiva-rh',
+      organization: 'Executiva Recursos Humanos',
+      role: 'Assistente Administrativo e Financeiro',
+      period: 'Nov/2023 – Fev/2025',
+      categories: ['Gestão & Operações'],
+      accent: 'emerald',
+      summary:
+        'Estruturação de rotinas administrativas, financeiras e de atendimento sob demanda.',
+      deliverables: [
+        {
+          title: 'Rotinas Financeiras e Fiscais',
+          description:
+            'Controle de contas a pagar e a receber, conferência de notas fiscais, boletos e títulos, acompanhamento de vencimentos e apoio à conciliação e fechamento de caixa.',
+        },
+        {
+          title: 'Gestão Documental e Atendimento',
+          description:
+            'Padronização de arquivos físicos e digitais, cadastros em sistemas internos e atendimento multicanal (presencial e e-mail).',
+        },
+      ],
+      tags: [
+        'Excel Avançado',
+        'Google Sheets',
+        'Financeiro',
+        'Gestão Documental',
+      ],
     },
     {
-      role: 'Sistema de Controle de Empréstimos — CAMVET (Projeto Voluntário)',
-      context: 'Centro Acadêmico de Medicina Veterinária (UFRA)',
-      period: 'Voluntário',
-      description:
-        'Desenvolvimento de aplicação local completa (Python, FastAPI, SQLAlchemy e SQLite) para digitalizar o controle de empréstimos de materiais do centro acadêmico, com prazo automático de 24h, auditoria de histórico, backup diário automático, documentação de engenharia e empacotamento em executável portátil para Windows.',
+      id: 'ufra-ensino-lideranca',
+      organization: 'Ensino, Pesquisa e Liderança (UFRA)',
+      role: 'Monitor Acadêmico & Pesquisador Bolsista',
+      period: 'Nov/2023 – Mar/2026',
+      categories: ['Gestão & Operações'],
+      accent: 'amber',
+      summary:
+        'Atuação contínua em capacitação técnica, pesquisa acadêmica e gestão organizacional.',
+      deliverables: [
+        {
+          title: 'Monitoria em Programação com Python (Voluntário – 20h/sem | Mai/2025 – Mar/2026)',
+          description:
+            'Mentoria técnica e suporte prático em Python a turmas de Engenharia Ambiental nas disciplinas de Técnicas de Programação I e II, conduzindo atendimentos focados em lógica de programação, depuração de código, configuração de ambientes e resolução de problemas.',
+        },
+        {
+          title: 'Pesquisa PNAES/PROAES (Bolsista – 20h/sem | Nov/2023 – Mai/2025)',
+          description:
+            'Pesquisa aplicada, curadoria de conteúdo e produção de recursos didáticos voltados à valorização da música paraense e da diversidade cultural regional, unindo organização documental e comunicação educativa.',
+        },
+        {
+          title: 'Semana do Calouro 2024 (ICIBE/UFRA)',
+          description:
+            'Atuação como ministrante de curso introdutório de Python (20h) para ingressantes e membro da comissão organizadora (30h), apoiando no planejamento logístico, coordenação operacional e atividades de acolhimento acadêmico.',
+        },
+      ],
+      tags: [
+        'Didática & Treinamento',
+        'Gestão de Eventos',
+        'Prestação de Contas',
+        'Comunicação',
+      ],
     },
-    /* {
-      role: 'Transporte Particular sob Agendamento',
-      context: 'Serviço Autônomo',
-      period: 'Sob Demanda',
-      description:
-        'Realização de deslocamentos urbanos e intermunicipais agendados com foco em segurança, pontualidade e planejamento de trajeto.',
-    }, */
   ],
 };
