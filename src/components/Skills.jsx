@@ -1,9 +1,10 @@
 import React from 'react';
-import { Award } from 'lucide-react';
+import { Award, BadgeCheck, ExternalLink } from 'lucide-react';
 import { PORTFOLIO_CONFIG } from '../config/portfolioConfig';
+import { isSafeUrl } from '../utils/security';
 
 export default function Skills() {
-  const { skills } = PORTFOLIO_CONFIG;
+  const { skills, certifications = [] } = PORTFOLIO_CONFIG;
 
   return (
     <section id="habilidades" className="border-b border-zinc-800/70 py-16 sm:py-20">
@@ -17,7 +18,7 @@ export default function Skills() {
           </h2>
         </div>
 
-        <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-8 grid gap-5 sm:grid-cols-2">
           {skills.map((category, idx) => (
             <div
               key={idx}
@@ -41,6 +42,57 @@ export default function Skills() {
             </div>
           ))}
         </div>
+
+        {certifications.length > 0 && (
+          <div className="mt-10">
+            <h3 className="text-xs font-bold tracking-wider text-zinc-400 uppercase">
+              Badges & Certificações Verificadas
+            </h3>
+
+            <div className="mt-4 grid gap-4 sm:grid-cols-2">
+              {certifications.map((cert, idx) => (
+                <div
+                  key={idx}
+                  className="flex items-center justify-between gap-4 rounded-2xl border border-cyan-500/25 bg-[#111318] p-5"
+                >
+                  <div className="flex items-center gap-3.5">
+                    {cert.badgeImage ? (
+                      <img
+                        src={cert.badgeImage}
+                        alt={`Badge ${cert.name}`}
+                        className="h-14 w-14 shrink-0 rounded-xl border border-zinc-800 bg-zinc-950 object-contain p-1"
+                        loading="lazy"
+                      />
+                    ) : (
+                      <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-cyan-500/30 bg-cyan-500/10 text-cyan-400">
+                        <BadgeCheck className="h-6 w-6" />
+                      </span>
+                    )}
+
+                    <div>
+                      <h4 className="text-sm font-bold text-zinc-100">{cert.name}</h4>
+                      <p className="mt-0.5 text-xs text-zinc-400">
+                        {cert.issuer} • {cert.year}
+                      </p>
+                    </div>
+                  </div>
+
+                  {isSafeUrl(cert.credentialUrl) && (
+                    <a
+                      href={cert.credentialUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex shrink-0 items-center gap-1.5 rounded-xl border border-cyan-500/35 bg-cyan-500/10 px-3 py-2 text-xs font-semibold text-cyan-300 transition hover:bg-cyan-500/20"
+                    >
+                      Verificar
+                      <ExternalLink className="h-3.5 w-3.5" />
+                    </a>
+                  )}
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
       </div>
     </section>
   );

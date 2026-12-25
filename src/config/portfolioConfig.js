@@ -25,7 +25,7 @@ export const PORTFOLIO_CONFIG = {
       /* 'Atendimento ágil, organizado e confiável para pessoas físicas e empresas. Combino experiência prática em sustentação de sistemas, análise de dados, rotinas administrativas e condução segura sob agendamento.', */
     aboutParagraphs: [
       'Sou graduando em Licenciatura em Computação (UFRA) com vivência prática em sustentação de sistemas administrativos, banco de dados, automação e apoio a rotinas operacionais.',
-      'Meu foco é resolver problemas de forma objetiva — seja estruturando uma planilha, analisando dados em SQL/Python, prestando suporte técnico ou realizando serviços pontuais com discrição e responsabilidade.',
+      'Meu foco é resolver problemas de forma objetiva, seja estruturando uma planilha, analisando dados em SQL/Python, prestando suporte técnico ou realizando serviços pontuais com discrição e responsabilidade.',
       'Trabalho com comunicação transparente, prazos combinados e respeito rigoroso à privacidade e segurança das informações de cada cliente.',
     ],
     // Opcional: coloque o caminho de uma foto em /public (ex.: '/foto-perfil.jpg') ou deixe vazio '' para usar o avatar estilizado com iniciais
@@ -200,6 +200,16 @@ export const PORTFOLIO_CONFIG = {
       group: 'Condução & Logística',
       items: ['Direção Defensiva', 'Planejamento de Rotas', 'Pontualidade', 'Atendimento Cordial'],
     }, */
+  ],
+
+  certifications: [
+    {
+      name: 'AWS re/Start Graduate',
+      issuer: 'Amazon Web Services (AWS) — via Credly',
+      year: '2025',
+      badgeImage: '/aws-re-start-graduate.png',
+      credentialUrl: 'https://www.credly.com/badges/5534f639-4271-44ef-81c2-5b9644ee3be8/public_url',
+    },
   ],
 
   experiences: [
