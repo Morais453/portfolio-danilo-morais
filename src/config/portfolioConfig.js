@@ -286,7 +286,7 @@ experiences: [
       id: 'ufra-eng-dados',
       organization: 'Projetos de Engenharia de Software, Dados e IA (UFRA)',
       role: 'Desenvolvedor Full-Stack, Analista de Requisitos & Pesquisador',
-      period: '2026 – 2027',
+      period: '2025 – 2027',
       categories: ['TI & Sistemas', 'Dados & IA'],
       accent: 'cyan',
       summary:
